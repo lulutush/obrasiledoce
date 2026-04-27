@@ -1,6 +1,3 @@
-[README.md](https://github.com/user-attachments/files/27142542/README.md)
-# obrasiledoce
-obrasiledoce
 # 🥗 Calorias
 
 Aplicativo web mobile-first para contagem de calorias, construído com React + Vite.
